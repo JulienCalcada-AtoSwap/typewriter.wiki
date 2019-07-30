@@ -1,6 +1,8 @@
 **This script need jQuery to work.**
 [download jquery](https://jquery.com/)
 
+### [See the demo](https://codepen.io/juliencalcada-atoswap/pen/bXqyYr)
+
 ## How to use it ?
 Create a `<p>` or `<div>` block (it works with other blocks too) with `class="typeIt-container"` attribute to indicate to the script where it needs to write your sentences.
 <br>Example : `<p class="typeIt-container"></p>`
